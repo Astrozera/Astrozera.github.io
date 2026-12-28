@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfólio dev web</title>
-<meta name="claude:search" content="Página de portfólio de um desenvolvedor full stack que faz sites, sistemas, dashboards e automações com IA. Mostra serviços, um backoffice com indicadores e monitoramento, o projeto Colmeia de agentes de IA, a experiência atual, as tecnologias e os contatos. Visual de painel de controle em cinza aço, preto e vermelho.">
+<meta name="claude:search" content="Página de portfólio de um desenvolvedor full stack que faz sites, sistemas, dashboards e automações com IA. Mostra serviços, um backoffice com indicadores, assistente de IA e WhatsApp, o projeto Colmeia de agentes de IA, a experiência atual, as tecnologias e os contatos. Visual de painel de controle em cinza aço, preto e vermelho.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -187,16 +187,21 @@ footer{background:var(--dark);color:#7f8992;font-size:14px;border-top:1px solid 
     <div class="proj">
       <div>
         <span class="kind">Sistema interno · empresa de software</span>
-        <h3 style="font-size:28px;margin-bottom:12px">Backoffice com indicadores, monitoramento e IA</h3>
-        <p>Painel administrativo usado pelas áreas da empresa: desenvolvimento, comercial, atendimento, marketing e diretoria. Reúne num só lugar os indicadores, o monitoramento dos sistemas e ferramentas de IA para o dia a dia.</p>
-        <div class="stackline"><span>Ruby on Rails</span><span>React</span><span>TypeScript</span><span>MongoDB</span><span>Redis e Sidekiq</span><span>Chart.js</span><span>OpenAI</span></div>
+        <h3 style="font-size:28px;margin-bottom:12px">Backoffice com indicadores, automação e IA</h3>
+        <p>Painel administrativo usado por todas as áreas da empresa: desenvolvimento, comercial, atendimento ao cliente, marketing e diretoria. Reúne indicadores, cadastro de clientes e contratos, monitoramento dos sistemas, WhatsApp dos vendedores e um assistente de IA que opera o próprio sistema.</p>
+        <p>Desenvolvido em equipe, com cada entrega em branch própria, revisão por pull request e testes automatizados.</p>
+        <div class="stackline"><span>Ruby on Rails</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis e Sidekiq</span><span>Chart.js</span><span>OpenAI</span><span>Evolution API</span></div>
       </div>
       <ul class="feat">
-        <li><b>Dashboards de indicadores</b><span>Criados e resolvidos por mês, saldo acumulado, filtros por módulo e desempenho por pessoa.</span></li>
-        <li><b>Quadro de trabalho</b><span>Cards com etapas, histórico, comentários com menções, anexos e integração com Jira e GitHub.</span></li>
+        <li><b>Assistente de IA dentro do sistema</b><span>Responde dúvidas lendo a documentação, executa ações com as permissões de quem pede e consulta os dados em português, só para leitura.</span></li>
+        <li><b>Equipe de agentes que corrige bugs</b><span>A partir de um card, agentes com papéis de gerente, desenvolvedor, tester e revisor escrevem os critérios, corrigem numa branch própria e entregam para revisão.</span></li>
+        <li><b>Triagem de pedidos com IA</b><span>A pessoa descreve o que precisa num chat, a IA pergunta o que falta e monta o card, com prioridade e prazo definidos pelo SLA.</span></li>
+        <li><b>WhatsApp dos vendedores</b><span>Conversas de todos os vendedores num só lugar, com conexão por QR code, histórico guardado e permissões de supervisão.</span></li>
+        <li><b>Dashboards de vendas e de desenvolvimento</b><span>Renovação de contratos (NRR e GRR), ranking de vendedores, bugs abertos e resolvidos por mês e desempenho por pessoa.</span></li>
+        <li><b>Clientes, contratos e saúde do cliente</b><span>Ficha da empresa, licenças a vencer e saúde do cliente, com dados importados e mantidos em sincronia com o sistema principal.</span></li>
         <li><b>Monitoramento próprio</b><span>Log central de erros e tempo de resposta (p50, p95) de vários sistemas da empresa.</span></li>
-        <li><b>Consultas em português</b><span>A pessoa pergunta "quantos usuários acessaram nos últimos 10 dias?" e a IA monta a consulta, só de leitura.</span></li>
-        <li><b>Login, cargos e permissões</b><span>Acesso por cargo, sincronização agendada e testes automatizados.</span></li>
+        <li><b>Extração automática de dados</b><span>Robôs que acompanham 22 bases públicas em sites, descobrem versões novas, extraem e validam os dados antes de publicar.</span></li>
+        <li><b>Login, cargos e permissões</b><span>Entrada com a conta Microsoft da empresa, cargos com acesso por área e por ação, e cadastro do time integrado a outro sistema.</span></li>
       </ul>
     </div>
 
@@ -236,9 +241,9 @@ footer{background:var(--dark);color:#7f8992;font-size:14px;border-top:1px solid 
     <h2>Tecnologias</h2>
     <div class="skills">
       <div><h3>Front-end</h3><p>React, TypeScript, JavaScript, HTML, CSS, Sass, Bootstrap</p></div>
-      <div><h3>Back-end</h3><p>Ruby on Rails, Node.js, APIs REST, filas com Sidekiq</p></div>
-      <div><h3>Banco de dados</h3><p>MongoDB, Redis e consultas para relatórios</p></div>
-      <div><h3>IA e automação</h3><p>Claude, OpenAI, agentes de IA, WhatsApp (Evolution API)</p></div>
+      <div><h3>Back-end</h3><p>Ruby on Rails, Node.js, APIs REST, filas com Sidekiq, integrações entre sistemas</p></div>
+      <div><h3>Banco de dados</h3><p>PostgreSQL, MongoDB, Redis, importação e sincronização de dados</p></div>
+      <div><h3>IA e automação</h3><p>Claude, OpenAI, agentes de IA, assistentes com ferramentas, MCP, WhatsApp (Evolution API)</p></div>
       <div><h3>Ferramentas</h3><p>Git, GitHub, Docker, testes automatizados (RSpec, Capybara)</p></div>
     </div>
   </div>
